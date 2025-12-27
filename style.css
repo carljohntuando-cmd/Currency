@@ -1,0 +1,146 @@
+/* ---------- Theme Variables ---------- */
+:root{
+  --bg:#e8f3ff;
+  --card:#ffffffcc;
+  --text:#0a0a0a;
+  --accent:#0061ff;
+}
+
+body.dark{
+  --bg:#050914;
+  --card:#0d1326cc;
+  --text:#f5f7ff;
+  --accent:#7ba0ff;
+}
+
+/* ---------- Body ---------- */
+body{
+  margin:0;
+  font-family:Segoe UI,Arial;
+  color:var(--text);
+  background:var(--bg);
+  overflow-x:hidden;
+}
+
+/* ---------- Animated currency symbols ---------- */
+body::before{
+  content:"💵 💶 💷 💴 💰";
+  position:fixed;
+  top:-10%;
+  left:0;
+  width:100%;
+  font-size:70px;
+  opacity:.12;
+  animation:float 18s linear infinite;
+  pointer-events:none;
+}
+
+@keyframes float{
+  0%{transform:translateY(0)}
+  100%{transform:translateY(120%)}
+}
+
+/* ---------- Layout ---------- */
+header{
+  padding:18px 26px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+main{
+  width:95%;
+  max-width:1000px;
+  margin:0 auto 40px;
+  display:grid;
+  gap:18px;
+}
+
+/* ---------- Cards ---------- */
+.card{
+  padding:18px;
+  border-radius:20px;
+  border:1px solid rgba(255,255,255,.35);
+  box-shadow:0 25px 45px rgba(0,0,0,.15);
+  transition:.35s ease;
+}
+
+.glass{
+  background:var(--card);
+  backdrop-filter:blur(14px) saturate(160%);
+}
+
+.card:hover{
+  transform:translateY(-6px);
+}
+
+/* ---------- Form Row ---------- */
+.row{
+  display:flex;
+  gap:8px;
+}
+
+input,select{
+  flex:1;
+  padding:10px;
+  font-size:16px;
+  border-radius:10px;
+  border:1px solid #ccc;
+}
+
+button{
+  padding:10px 16px;
+  border-radius:10px;
+  cursor:pointer;
+  border:none;
+  background:var(--accent);
+  color:white;
+  font-weight:600;
+}
+
+/* ---------- Result ---------- */
+.result{
+  margin-top:12px;
+  font-size:20px;
+  font-weight:bold;
+}
+
+/* ---------- Popular Rates ---------- */
+.popular-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+  gap:10px;
+}
+
+.pop-item{
+  padding:12px;
+  border-radius:14px;
+  background:#ffffff20;
+  backdrop-filter:blur(8px);
+  border:1px solid #ffffff55;
+}
+
+/* ---------- History ---------- */
+.history-list{
+  list-style:none;
+  padding-left:0;
+  max-height:240px;
+  overflow-y:auto;
+}
+
+.history-list li{
+  padding:8px 4px;
+  border-bottom:1px dashed #ccc;
+}
+
+.clear-btn{
+  margin-top:10px;
+  background:#ff4c4c;
+}
+
+/* ---------- Footer ---------- */
+footer{
+  text-align:center;
+  padding:14px;
+  opacity:0.8;
+}

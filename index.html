@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Currency Exchange Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>💱 Currency Exchange Dashboard</h1>
+  <button id="themeToggle">🌙 Dark Mode</button>
+</header>
+
+<main>
+
+  <!-- Converter -->
+  <section class="card glass">
+    <h2>Currency Converter</h2>
+
+    <div class="row">
+      <input type="number" id="amount" value="1" min="0">
+      <select id="from"></select>
+      <button id="swap">⇄</button>
+      <select id="to"></select>
+    </div>
+
+    <button id="convert">Convert</button>
+
+    <div id="result" class="result">Enter amount and click convert</div>
+  </section>
+
+  <!-- Popular Rates -->
+  <section class="card glass">
+    <h2>🔥 Popular Currency Rates Today</h2>
+    <div id="popular" class="popular-list">
+      Loading...
+    </div>
+  </section>
+
+  <!-- Conversion History -->
+  <section class="card glass">
+    <h2>🧾 Conversion History</h2>
+
+    <ul id="historyList" class="history-list">
+      No conversions yet
+    </ul>
+
+    <button id="clearHistory" class="clear-btn">Clear History</button>
+  </section>
+
+</main>
+
+<footer>
+  Live exchange rates — Frankfurter API
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
